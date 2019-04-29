@@ -1,9 +1,5 @@
-Welcome to the activity wiki!
 
 <!-- TITLE: Notice du plugin Activity -->
-
-Objectif du document
-====================
 
 Il s’agit de décrire les différentes fonctionnalités du plugin Gestion des activités.
 
