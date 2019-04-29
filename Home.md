@@ -10,9 +10,9 @@ Le plugin doit permettre à un collaborateur de disposer d’un point d’entré
 
 Le collaborateur peut renseigner son activité :
 
--   **Non liés à des tickets** : Ajout d’activité via la sélection d’une plage horaire sur le calendrier intégré au plugin.
+-   **Non liée à des tickets** : Ajout d’activité via la sélection d’une plage horaire sur le calendrier intégré au plugin.
 
--   **Lié à des tickets** : au fil de l’eau au moyen de tickets GLPI (planification des tâches)
+-   **Liée à des tickets** : au fil de l’eau au moyen de tickets GLPI (planification des tâches)
 
 Il peut à tout moment consulter son activité pour le mois en cours ou les mois passés grâce à une vue calendaire récapitulative.
 
@@ -103,7 +103,7 @@ Le menu « **Configuration du plugin** » permet :
 
 -   D’activer ou non la répartition du temps : Si la somme des durées des activités d’un jour est supérieure à 1 jour, les temps peuvent être répartis sur les jours suivants. Cela est visible dans le calendrier et dans le compte rendu d’activité (CRA).
 
--   D’autoriser uniquement les activités paires : Si une activité ajoutée sur le calendrier à un nombre d’heure impaire, elle ne peut être ajoutée et un message d’erreur s’affiche.
+-   D’autoriser uniquement les activités paires : Si une activité ajoutée sur le calendrier à un nombre d’heure impair, elle ne peut être ajoutée et un message d’erreur s’affiche.
 
 -   De définir le principal client. Cela permet d’afficher un nom sur le PDF du CRA généré.
 
