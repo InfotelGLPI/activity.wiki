@@ -63,21 +63,6 @@ Ensuite appuyer sur le bouton « **Installer** » près du nom du plugin, puis �
 
 Le plugin est alors en état de fonctionner sur GLPI et est disponible dans le menu « **Outils** ».
 
-Modification du cœur de GLPI
-----------------------------
-
-Une modification est à apporter dans un fichier de GLPI.
-
-Ce fichier se trouve glpi/inc/html.class.php, il faut ajouter la ligne qui est présente ci-dessous (en vert):
-
-Fichier patch pour la version GLPI 9.1.2 :
-
-![](https://raw.githubusercontent.com/InfotelGLPI/activity/master/wiki/f7e2369e5bff77c655ab0dbb33fd5d3f.png)
-
-La ligne qui est à ajouter :
-
-Plugin::doHook('display_cmenu');
-
 Droits
 ======
 
